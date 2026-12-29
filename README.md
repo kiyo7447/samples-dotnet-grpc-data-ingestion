@@ -1,3 +1,6 @@
+> [!IMPORTANT]
+> このリポジトリは [samples-dotnet](https://github.com/kiyo7447/samples-dotnet/tree/main/grpc-data-ingestion) に統合しました。今後の更新は統合先で行います。
+
 # RealTimeBigDataWorkloadProcess
 大量の受信データを効率よく取り込む
 - 実際の処理中のPCの利用状況
